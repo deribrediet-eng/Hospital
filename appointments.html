@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointments | Bella Hospital</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/appointments.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <a class="logo" href="index.html">Bella Hospital</a>
+        <nav class="lists" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="departments.html">Departments</a>
+            <a href="doctors.html">Care team</a>
+            <a href="contact.html">Contact</a>
+            <a class="special" href="appointments.html" aria-current="page">Request an appointment</a>
+        </nav>
+    </header>
+    <main class="page-content">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h1>Appointment request</h1>
+        <p>Complete this form to prepare an appointment request. This demo does not send or save your information; contact the hospital directly to book.</p>
+        <form class="appointment-form" id="appointment-form">
+            <label for="patient-name">Your name</label>
+            <input id="patient-name" name="patient-name" type="text" autocomplete="name" required>
+
+            <label for="patient-email">Email address</label>
+            <input id="patient-email" name="patient-email" type="email" autocomplete="email" required>
+
+            <label for="department">Department</label>
+            <select id="department" name="department" required>
+                <option value="">Choose a department</option>
+                <option>General medicine</option>
+                <option>Cardiology</option>
+                <option>Pediatrics</option>
+                <option>Maternity care</option>
+            </select>
+
+            <label for="preferred-date">Preferred date</label>
+            <input id="preferred-date" name="preferred-date" type="date" required>
+
+            <button class="button" type="submit">Review request</button>
+            <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+        <p class="urgent-note">For emergencies, contact your local emergency services. This form is not monitored for urgent requests.</p>
+    </main>
+    <footer class="ft"><p>&copy; 2026 Bella Hospital</p><a href="contact.html">Contact us</a></footer>
+</body>
+</html>
